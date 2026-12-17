@@ -37,7 +37,7 @@ with st.sidebar:
     groq_key = st.text_input("Groq API key", value=secret("GROQ_API_KEY"), type="password")
     gemini_key = st.text_input("Gemini API key", value=secret("GEMINI_API_KEY"), type="password")
     groq_model = secret("GROQ_MODEL", "whisper-large-v3")
-    gemini_model = secret("GEMINI_MODEL", "gemini-2.5-flash")
+    gemini_model = secret("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 file = st.file_uploader("Upload audio", type=["mp3", "wav", "m4a", "ogg", "flac", "mp4", "webm"])
 if file:
